@@ -1,0 +1,47 @@
+/* Write your CSS here */
+* {
+  font-family: 'Roboto';
+}
+.cowin-container {
+  background-color: #161625;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.cowin-inner-container {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+
+  width: 70vw;
+}
+.heading {
+  color: #2cc6c6;
+  font-size: 20px;
+}
+.logo-container {
+  display: flex;
+  flex-direction: row;
+}
+.logo {
+  height: 30px;
+  margin-top: 12px;
+  margin-right: 8px;
+}
+.title {
+  color: #cbd5e1;
+}
+.failure-img {
+  height: 300px;
+  width: 300px;
+}
+.failure-head {
+  color: #ffffff;
+}
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
